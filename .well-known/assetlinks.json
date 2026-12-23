@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.cittadinos.twa",
-        "sha256_cert_fingerprints": ["E2:C2:75:36:B5:C7:66:87:91:D6:89:4F:AB:CA:0E:30:C1:E7:1F:E2:96:B6:17:FB:AB:7C:3E:51:DD:5C:1D:B2"]
-      }
-    }]
